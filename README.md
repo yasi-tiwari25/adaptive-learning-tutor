@@ -24,18 +24,17 @@ streamlit run adaptive_learning_app_fixed.py
 
 3. Open your browser to `http://localhost:8501`
 
-## Deployment
+Deployment
 
 This app is designed for deployment on Streamlit Community Cloud. The app uses only local data and requires no external APIs.
 
-## Tech Stack
+Tech Stack
 
 - **Frontend**: Streamlit
 - **Backend**: Python
 - **Data**: Local JSON structures (no external dependencies)
 - **Deployment**: Streamlit Community Cloud
-
-## Educational Focus
+Educational Focus
 
 Built specifically for Indian students with:
 - Curriculum-aligned math problems
@@ -43,4 +42,3 @@ Built specifically for Indian students with:
 - Encouraging feedback system
 - Performance analytics
 
-Made with ❤️ for Indian students
