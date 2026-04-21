@@ -1,4 +1,4 @@
-# 🎓 Adaptive Learning Tutor
+# Adaptive Learning Tutor
 
 An AI-powered personalized learning app focused on improving education quality for Indian students.
 
